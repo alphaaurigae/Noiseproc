@@ -11,8 +11,8 @@
 
 namespace
 {
-    constexpr int width = 1920;
-    constexpr int height = 1080;
+    constexpr int width = 8192;
+    constexpr int height = 8192;
     constexpr float pi = std::numbers::pi_v<float>;
 
     struct Pixel
